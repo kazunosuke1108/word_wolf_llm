@@ -1,0 +1,20 @@
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+data/
+**/__pycache__/
+**/.pytest_cache/
+**/.mypy_cache/
+**/.ruff_cache/
+**/.venv/
+**/data/
+frontend/node_modules/
+frontend/dist/
+*.tsbuildinfo
+.env
+.env.local
+.env.*.local
+.env copy.example
+query_to_codex.md
