@@ -1,0 +1,412 @@
+:root {
+  font-family:
+    Inter, "Noto Sans JP", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: #1b2420;
+  background: #f3f7f5;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+button {
+  border: 0;
+  border-radius: 8px;
+  background: #007a5a;
+  color: #ffffff;
+  cursor: pointer;
+  font: inherit;
+  font-weight: 700;
+  min-height: 44px;
+  padding: 0 18px;
+}
+
+button:hover:not(:disabled) {
+  background: #006146;
+}
+
+button:disabled {
+  background: #b8c7c1;
+  color: #edf4f0;
+  cursor: not-allowed;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+
+.app-shell {
+  margin: 0 auto;
+  max-width: 1180px;
+  padding: 28px;
+}
+
+.topbar {
+  align-items: center;
+  display: flex;
+  gap: 20px;
+  justify-content: space-between;
+  margin-bottom: 22px;
+}
+
+.brand {
+  align-items: center;
+  display: flex;
+  gap: 16px;
+  min-width: 0;
+}
+
+.brand-mark {
+  border: 1px solid #c7d8d0;
+  border-radius: 8px;
+  flex: 0 0 auto;
+  height: 72px;
+  width: 72px;
+}
+
+.eyebrow {
+  color: #c7254e;
+  font-size: 0.82rem;
+  font-weight: 800;
+  letter-spacing: 0;
+  margin-bottom: 4px;
+}
+
+h1 {
+  font-size: 2rem;
+  line-height: 1.15;
+  overflow-wrap: anywhere;
+}
+
+.connection {
+  background: #ffffff;
+  border: 1px solid #d9e4df;
+  border-radius: 8px;
+  display: grid;
+  gap: 4px;
+  max-width: 360px;
+  min-width: 220px;
+  padding: 12px 14px;
+}
+
+.connection span,
+.metric span,
+.panel-heading span,
+time,
+small {
+  color: #607269;
+  font-size: 0.82rem;
+}
+
+.connection strong {
+  font-size: 0.9rem;
+  overflow-wrap: anywhere;
+}
+
+.control-panel,
+.panel,
+.metric,
+.player-token {
+  background: #ffffff;
+  border: 1px solid #d9e4df;
+  border-radius: 8px;
+}
+
+.control-panel {
+  display: grid;
+  gap: 14px;
+  margin-bottom: 16px;
+  padding: 16px;
+}
+
+.button-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.message {
+  color: #33443c;
+  min-height: 1.5rem;
+}
+
+.status-grid {
+  display: grid;
+  gap: 12px;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  margin-bottom: 16px;
+}
+
+.metric {
+  display: grid;
+  gap: 6px;
+  min-height: 86px;
+  padding: 14px;
+}
+
+.metric strong {
+  font-size: 1.18rem;
+  overflow-wrap: anywhere;
+}
+
+.player-strip {
+  display: grid;
+  gap: 12px;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  margin-bottom: 16px;
+}
+
+.player-token {
+  align-items: center;
+  display: flex;
+  gap: 10px;
+  min-height: 64px;
+  padding: 12px;
+}
+
+.player-token span {
+  align-items: center;
+  background: #e7b416;
+  border-radius: 8px;
+  color: #1b2420;
+  display: inline-flex;
+  flex: 0 0 auto;
+  font-weight: 900;
+  height: 38px;
+  justify-content: center;
+  width: 38px;
+}
+
+.player-token strong {
+  overflow-wrap: anywhere;
+}
+
+.player-token.active {
+  border-color: #007a5a;
+  box-shadow: 0 0 0 2px rgba(0, 122, 90, 0.16);
+}
+
+.main-grid {
+  display: grid;
+  gap: 16px;
+  grid-template-columns: minmax(0, 1.25fr) minmax(320px, 0.75fr);
+  margin-bottom: 16px;
+}
+
+.panel {
+  padding: 16px;
+}
+
+.panel-heading {
+  align-items: center;
+  border-bottom: 1px solid #e1eae6;
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 14px;
+  padding-bottom: 12px;
+}
+
+h2 {
+  font-size: 1.2rem;
+}
+
+h3 {
+  font-size: 1rem;
+  margin-bottom: 10px;
+}
+
+.log-list,
+.private-list,
+.assignment-list,
+.vote-list {
+  display: grid;
+  gap: 10px;
+}
+
+.log-entry,
+.private-entry {
+  border: 1px solid #e1eae6;
+  border-radius: 8px;
+  display: grid;
+  gap: 6px;
+  padding: 12px;
+}
+
+.log-entry p,
+.private-entry p {
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+}
+
+.log-entry span {
+  color: #007a5a;
+  font-size: 0.84rem;
+  font-weight: 800;
+}
+
+.empty {
+  color: #607269;
+  padding: 6px 0;
+}
+
+.result-block {
+  display: grid;
+  gap: 14px;
+}
+
+.winner {
+  background: #eaf4ef;
+  border-left: 4px solid #007a5a;
+  border-radius: 8px;
+  font-size: 1.25rem;
+  font-weight: 900;
+  padding: 12px;
+}
+
+dl {
+  display: grid;
+  gap: 10px;
+  margin: 0;
+}
+
+dl div,
+.assignment-list p,
+.vote-list p {
+  align-items: center;
+  border-bottom: 1px solid #e1eae6;
+  display: flex;
+  gap: 12px;
+  justify-content: space-between;
+  min-height: 38px;
+  padding-bottom: 8px;
+}
+
+dt {
+  color: #607269;
+}
+
+dd {
+  font-weight: 800;
+  margin: 0;
+  overflow-wrap: anywhere;
+  text-align: right;
+}
+
+.replay-panel {
+  margin-bottom: 24px;
+}
+
+.replay-grid {
+  display: grid;
+  gap: 18px;
+  grid-template-columns: minmax(260px, 0.55fr) minmax(0, 1fr);
+}
+
+.assignment-list strong {
+  min-width: 88px;
+}
+
+.assignment-list span {
+  font-weight: 800;
+}
+
+.assignment-list em {
+  color: #c7254e;
+  font-style: normal;
+  font-weight: 800;
+}
+
+.private-entry header {
+  align-items: center;
+  display: flex;
+  gap: 10px;
+  justify-content: space-between;
+}
+
+.private-entry header span {
+  color: #607269;
+  font-size: 0.78rem;
+  overflow-wrap: anywhere;
+  text-align: right;
+}
+
+@media (max-width: 900px) {
+  .app-shell {
+    padding: 18px;
+  }
+
+  .topbar,
+  .main-grid,
+  .replay-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .topbar {
+    align-items: stretch;
+    display: grid;
+  }
+
+  .connection {
+    max-width: none;
+    min-width: 0;
+  }
+
+  .status-grid,
+  .player-strip {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 560px) {
+  .app-shell {
+    padding: 12px;
+  }
+
+  .brand {
+    align-items: flex-start;
+  }
+
+  .brand-mark {
+    height: 58px;
+    width: 58px;
+  }
+
+  h1 {
+    font-size: 1.55rem;
+  }
+
+  .button-row,
+  dl div,
+  .assignment-list p,
+  .vote-list p,
+  .private-entry header {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  button {
+    width: 100%;
+  }
+
+  .status-grid,
+  .player-strip {
+    grid-template-columns: 1fr;
+  }
+
+  dd,
+  .private-entry header span {
+    text-align: left;
+  }
+}

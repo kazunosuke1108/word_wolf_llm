@@ -1,0 +1,1 @@
+"""Word Wolf backend application."""
